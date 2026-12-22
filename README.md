@@ -1,5 +1,7 @@
 # π — First 1000 Digits
 
+**[Live demo](https://enfren.github.io/pi/)**
+
 A single-file, zero-dependency visualization of the first 1000 decimal places of π.
 
 ## Features
@@ -16,7 +18,7 @@ Open `index.html` in any modern browser. That's it.
 ## Tech
 
 - HTML / CSS / vanilla JS
-- CSS custom properties, `clamp()`, `background-clip: text`
+- `clamp()`, `background-clip: text`, `@keyframes`
 - SVG turbulence for paper texture
 - No frameworks, no libraries
 
