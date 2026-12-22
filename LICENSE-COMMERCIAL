@@ -1,0 +1,63 @@
+# Commercial License — Pi
+
+This document governs commercial use of **Pi** by enfren.
+
+The default license for this project is [CC BY-NC-SA 4.0](LICENSE), which
+prohibits commercial use. This file defines the terms under which
+commercial use **is** permitted.
+
+## Scope
+
+A commercial license grants the right to:
+
+- Include Pi (or portions thereof) in a product or service
+  that generates revenue
+- Use the code in client or employer work
+- Distribute the code in paid courses, tutorials, or paid content
+
+## Exclusions
+
+This license does **not** grant:
+
+- The right to relicense or sublicense the code
+- The right to remove attribution to the original author
+- A trademark license for any associated names or branding
+
+## Attribution
+
+Commercial users must retain the following notice in their project:
+
+    Pi by enfren — https://github.com/enfren/pi
+
+## How to Request
+
+Open a GitHub issue at:
+
+  https://github.com/enfren/pi/issues
+
+Include:
+
+1. Your name / organization
+2. Intended use (brief description)
+
+## Acceptance
+
+By purchasing or receiving a commercial license, you agree to the terms
+above. Licenses are non-transferable unless stated otherwise.
+
+## Disclaimer
+
+Pi is provided "as is," without warranty of any kind, express or implied,
+including but not limited to merchantability, fitness for a particular
+purpose, and non-infringement. The entire risk as to quality and
+performance is with the licensee.
+
+## Termination
+
+This license is automatically terminated if the licensee breaches any
+term. Upon termination, the licensee must cease all commercial use and
+remove Pi from any product or service.
+
+## Contact
+
+  https://github.com/enfren   
